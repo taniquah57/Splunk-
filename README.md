@@ -18,12 +18,23 @@ This hands-on lab explored the fundamentals of Splunk, focusing on data ingestio
 - Allows you to bring data into Splunk.
 - Data can come from log files, servers, applications, network devices, and other sources.
 - Splunk indexes the data so you can search and investigate it.
+
+<img width="1350" height="423" alt="image" src="https://github.com/user-attachments/assets/803010ee-a0c2-4b31-956e-5e7c9915c77c" />
+
+Then click Monitor and then it'll take you to this page click Local Event Logs. Here you edit what is available for viewing. 
+
+<img width="1746" height="688" alt="image" src="https://github.com/user-attachments/assets/180f3fa5-c192-4d59-a975-4729fd6915d1" />
+
+  
 2. Search Index
 - An index is where Splunk stores and organizes incoming data.
 - Searching index=* allows you to search across all indexes you have permission to access.
 - Searching a specific index limits your results to that index.
 Example:
 index=*
+
+<img width="907" height="321" alt="image" src="https://github.com/user-attachments/assets/282b854a-5017-4d12-bb83-a794623b6d83" />
+
 
 
 3. Fields
@@ -34,6 +45,9 @@ Examples:
 - src_ip – What IP address did the activity come from?
 - action – What action occurred?
 - host – Which device generated the event?
+
+  <img width="1461" height="618" alt="image" src="https://github.com/user-attachments/assets/4aae2e5a-e289-4717-b60e-9242d498e4a8" />
+
 4. Login Activity
 To investigate who logged into an account, you can search authentication logs.
 
@@ -49,6 +63,9 @@ You can look for:
 - Source IP address
 - Successful logins
 - Failed login attempts
+
+
+
 
   <img width="975" height="532" alt="image" src="https://github.com/user-attachments/assets/91eb2af1-0766-430d-bd9a-98d0a68e133c" />
 
@@ -68,4 +85,10 @@ You can investigate:
 - Systems where commands were executed
 Note: The exact information available depends on which logs and data sources have been configured.
 
-<img width="975" height="540" alt="image" src="https://github.com/user-attachments/assets/1b21e091-5bce-4c93-9938-63992fd92835" />
+
+
+## What I learned ## 
+
+## **What I Learned**
+
+I learned how to navigate Splunk, search log data, and use filters to find specific information. I practiced reviewing login activity, identifying usernames and IP addresses, and using PowerShell logs to see what commands were executed on a system. This lab helped me better understand how security analysts use Splunk to monitor activity, investigate suspicious behavior, and identify potential security threats.
